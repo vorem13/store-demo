@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://store-postgres:5432/storedb
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+server:
+  port: 8080
